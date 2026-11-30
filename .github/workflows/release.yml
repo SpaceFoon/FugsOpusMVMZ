@@ -52,7 +52,6 @@ jobs:
       files: |
         FugsOpusMV-MZ.js
         LICENSE
-        NOTICE.md
         README.md
       install_notes: |
         Enable FugsOpusMV-MZ in Plugin Manager.
