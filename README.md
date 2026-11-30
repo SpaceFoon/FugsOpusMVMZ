@@ -33,4 +33,4 @@ This plugin is open source. If it saves you time, you can support ongoing work t
 
 ## License and credit
 
-MIT. See [LICENSE](LICENSE). Credit Fugahagen if you wish.
+MIT for SpaceFoon's own changes: see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). The MV code is adapted from RPG Maker MV CoreScript (MIT, Copyright (c) 2015 KADOKAWA CORPORATION./YOJI OJIMA). The MZ code is adapted from the RPG Maker MZ core script, which MIT does not cover; permission to redistribute it this way is unclear. Credit Fugahagen if you wish.
