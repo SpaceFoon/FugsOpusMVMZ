@@ -4,7 +4,7 @@ Read OGG Opus loop metadata in RPG Maker MV and MZ so loop-tagged audio can loop
 
 | | |
 |---|---|
-| **Version** | 1.0.0 |
+| **Version** | 1.1.0 |
 | **Engines** | RPG Maker MV 1.6.3+ and MZ |
 | **Plugin file** | `FugsOpusMV-MZ.js` |
 | **License** | MIT ([LICENSE](LICENSE)) |
@@ -33,4 +33,4 @@ This plugin is open source. If it saves you time, you can support ongoing work t
 
 ## License and credit
 
-MIT for SpaceFoon's own changes: see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). The MV code is adapted from RPG Maker MV CoreScript (MIT, Copyright (c) 2015 KADOKAWA CORPORATION./YOJI OJIMA). The MZ code is adapted from the RPG Maker MZ core script, which MIT does not cover; permission to redistribute it this way is unclear. Credit Fugahagen if you wish.
+MIT. See [LICENSE](LICENSE). The plugin contains no RPG Maker code: it wraps the loop-tag reader in your project's own `rpg_core.js` (MV) or `rmmz_core.js` (MZ) and calls that engine's metadata reader. Credit Fugahagen if you wish.
