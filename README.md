@@ -27,6 +27,10 @@ Read OGG Opus loop metadata in RPG Maker MV and MZ so loop-tagged audio can loop
 - In MV, Opus files do not preview in the editor; they can loop during gameplay.
 - In MZ, Opus files may play in the editor without honoring loop metadata; check looping in gameplay.
 
+## Support development
+
+This plugin is open source. If it saves you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
+
 ## License and credit
 
 MIT. See [LICENSE](LICENSE). Credit Fugahagen if you wish.
